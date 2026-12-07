@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <script src="https://gcicc.github.io/family/family-nav.js" data-site="family-casino" defer></script>
-<title>Cicconetti Casino &amp; Savings Club</title>
+<title>The Grand: A Multi-Generational Family Guide</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -89,7 +89,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 @keyframes chase { to { background-position: 11px 0, 11px 100%; } }
 @media (prefers-reduced-motion: reduce) { .marquee::before { animation: none; } }
 .marquee h1 { font-family: var(--display); font-weight: 400; font-size: clamp(40px, 9vw, 84px); color: var(--marquee); text-shadow: 0 0 18px rgba(233,185,58,.35); }
-.marquee .sub { font-family: var(--display); font-size: clamp(20px, 3.6vw, 30px); margin-top: 6px; }
+.marquee .sub { display: block; color: var(--felt-fg); text-shadow: none; font-family: var(--display); font-size: clamp(20px, 3.6vw, 30px); margin-top: 6px; }
 .marquee .tag { color: var(--felt-muted); margin-top: 12px; }
 .urgent { display: flex; gap: 14px; align-items: center; margin-top: 20px; padding: 16px 20px; border-radius: 14px; background: var(--red-soft); color: var(--fg); text-decoration: none; border: 2px solid var(--red); }
 .urgent b { color: var(--red); }
@@ -103,7 +103,9 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .tile span { color: var(--muted); font-size: 18px; }
 .tile.casino-tile { background: linear-gradient(135deg, #3a1420, #1d0810); border-color: #b9851a; color: #f5e7c8; }
 .tile.casino-tile span { color: #e8d9c0; }
-.tile:last-child { grid-column: 1 / -1; }
+.tile:only-child { grid-column: 1 / -1; }
+.floor { font-size: 26px; margin-top: 30px; }
+.floor + .tiles { margin-top: 12px; }
 .tile.casino-tile b { font-family: var(--display); font-weight: 400; color: var(--marquee); font-size: 30px; }
 
 /* ---------- Big toggles and "show more" ---------- */
@@ -475,7 +477,7 @@ footer button { background: none; border: 0; color: var(--marquee); text-decorat
   <div class="wrap">
     <a class="home-link" href="#home" aria-label="Lobby">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
-      <span>Cicconetti Casino</span>
+      <span>The Grand</span>
     </a>
     <a class="chip-credits" href="#casino" aria-label="Your play chips" data-credits>$50</a>
   </div>
@@ -486,17 +488,13 @@ footer button { background: none; border: 0; color: var(--marquee); text-decorat
 <section class="view" id="view-home">
   <div class="wrap">
     <div class="marquee">
-      <p class="eyebrow" style="color: var(--felt-muted)">Atlantic County's finest imaginary casino</p>
-      <h1>Cicconetti Casino</h1>
-      <p class="sub">&amp; Senior Savings Club</p>
-      <p class="tag">Free chips. Real deals. No con men allowed.</p>
+      <h1>The Grand <span class="sub">A Multi-Generational Family Guide</span></h1>
+      <p class="tag">Real help, by age. The casino is downstairs.</p>
     </div>
     <a class="urgent" id="urgent" href="#dates" hidden></a>
-    <nav class="tiles" aria-label="Rooms">
-      <a class="tile casino-tile" href="#casino">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" rx="12" fill="#f5efdc" stroke="#e9b93a" stroke-width="3"/><circle cx="20" cy="20" r="5" fill="#b3122b"/><circle cx="44" cy="20" r="5" fill="#b3122b"/><circle cx="32" cy="32" r="5" fill="#b3122b"/><circle cx="20" cy="44" r="5" fill="#b3122b"/><circle cx="44" cy="44" r="5" fill="#b3122b"/></svg>
-        <b>Play the casino</b><span>Slots, video poker and the big wheel. Play money only.</span>
-      </a>
+    <nav aria-label="Rooms">
+    <h2 class="floor">65 and up</h2>
+    <div class="tiles">
       <a class="tile" href="#money">
         <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="#e0f1e6" stroke="#0f6a42" stroke-width="3"/><text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="34" fill="#0f6a42">$</text></svg>
         <b>Money you're owed</b><span>Discounts and benefits for seniors, veterans and retired teachers.</span>
@@ -517,10 +515,21 @@ footer button { background: none; border: 0; color: var(--marquee); text-decorat
         <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 40l6-14c1-3 4-5 7-5h22c3 0 6 2 7 5l6 14v10H8z" fill="#e9ece9" stroke="#45554b" stroke-width="3"/><circle cx="19" cy="50" r="6" fill="#45554b"/><circle cx="45" cy="50" r="6" fill="#45554b"/><path d="M16 36h32" stroke="#45554b" stroke-width="3"/></svg>
         <b>New gadgets</b><span>The Tesla that drives itself, robot butlers, and simpler helpers.</span>
       </a>
+    </div>
+    <h2 class="floor">18 to 35</h2>
+    <div class="tiles">
       <a class="tile" href="#adulting">
         <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="10" width="44" height="48" rx="6" fill="#e3edf7" stroke="#2c5d8f" stroke-width="3"/><rect x="22" y="5" width="20" height="10" rx="4" fill="#2c5d8f"/><path d="M18 27l4 4 7-8M18 44l4 4 7-8" fill="none" stroke="#0f6a42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 28h12M35 45h12" stroke="#2c5d8f" stroke-width="4" stroke-linecap="round"/></svg>
         <b>Adulting 101</b><span>For the kids and grandkids, college age to mid-30s.</span>
       </a>
+    </div>
+    <h2 class="floor">Downstairs, for everyone</h2>
+    <div class="tiles">
+      <a class="tile casino-tile" href="#casino">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" rx="12" fill="#f5efdc" stroke="#e9b93a" stroke-width="3"/><circle cx="20" cy="20" r="5" fill="#b3122b"/><circle cx="44" cy="20" r="5" fill="#b3122b"/><circle cx="32" cy="32" r="5" fill="#b3122b"/><circle cx="20" cy="44" r="5" fill="#b3122b"/><circle cx="44" cy="44" r="5" fill="#b3122b"/></svg>
+        <b>Play the casino</b><span>Slots, video poker and the big wheel. Play money only.</span>
+      </a>
+    </div>
     </nav>
   </div>
 </section>
@@ -555,7 +564,7 @@ footer button { background: none; border: 0; color: var(--marquee); text-decorat
         <div class="slot-machine" id="slot-machine">
           <div class="topper">
             <div class="bulbs" id="bulbs-top" aria-hidden="true"></div>
-            <div class="topper-sign"><span>Cicconetti</span><b>Lucky 7s</b></div>
+            <div class="topper-sign"><span>The Grand</span><b>Lucky 7s</b></div>
             <div class="jackpot-strip">Top award <output>1,500</output></div>
             <div class="bulbs" id="bulbs-bottom" aria-hidden="true" style="margin-top:8px"></div>
           </div>
@@ -2082,7 +2091,7 @@ function renderWheelImage() {
   for (let i = 0; i < 24; i++) { const a = (i / 24) * 6.283; const bx = C + Math.cos(a) * (R0 - 26), by = C + Math.sin(a) * (R0 - 26); const bg2 = g.createRadialGradient(bx - 1, by - 1, 0, bx, by, 6); bg2.addColorStop(0, "#fffbe0"); bg2.addColorStop(1, "#c98a00"); g.fillStyle = bg2; g.beginPath(); g.arc(bx, by, 5, 0, 6.283); g.fill(); }
   g.fillStyle = "#e9b93a"; g.textAlign = "center"; g.textBaseline = "middle";
   g.font = '64px Limelight, Rockwell, Georgia, serif'; g.fillText("Big Six", C, C - 8);
-  g.font = '22px Limelight, Rockwell, Georgia, serif'; g.fillStyle = "#f5efdc"; g.fillText("Cicconetti Casino", C, C + 42);
+  g.font = '22px Limelight, Rockwell, Georgia, serif'; g.fillStyle = "#f5efdc"; g.fillText("The Grand Casino", C, C + 42);
 }
 const wc = $("#wheel"), wg = wc.getContext("2d");
 const WCX = wc.width / 2, WCY = 70 + WR + 10;
